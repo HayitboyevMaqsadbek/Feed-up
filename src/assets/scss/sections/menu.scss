@@ -1,0 +1,88 @@
+.menu {
+    margin-top: 130px;
+
+    &_left {
+        width: 350px;
+        height: calc(100% - 100px);
+        position: sticky;
+        top: 150px;
+        // overflow: auto;
+    }
+
+    &_right{
+        
+    }
+
+    &_wrap {
+        display: flex;
+        // align-items: center;
+        gap: 10px;
+    }
+    &_section {
+        scroll-margin-top: 180px;
+        margin-bottom: 50px;
+    }
+    &_nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        &-item {
+            display: flex;
+            align-items: center;
+            height: 50px;
+            width: 100%;
+            transition: all 0.3s ease-in-out;
+            color: black;
+            font-size: 18px;
+            padding: 5px 12px;
+            border-radius: 15px;
+            &:hover {
+                background-color: red;
+                color: white;
+            }
+            &.active {
+                background-color: red;
+                color: white;
+            }
+        }
+    }
+
+    &_item {
+        display: flex;
+        flex-direction: column;
+        // grid-template-columns: repeat(3, 1fr);
+    }
+
+    &-card__item {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+html {
+    scroll-behavior: smooth; /* ixtiyoriy, lekin yoqimli effekt beradi */
+}
+
+/* ixtiyoriy: faqat ko‘rinish uchun */
+.menu_nav-item {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+// .menu_section-title {
+//     font-size: 28px;
+//     font-weight: 700;
+//     margin: 24px 0 16px;
+// }
+.menu_cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(240px, 1fr));
+    gap: 20px;
+    margin-top: 10px;
+}

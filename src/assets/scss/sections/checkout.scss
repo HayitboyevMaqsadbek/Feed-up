@@ -1,0 +1,15 @@
+.checkout{
+    &_wrap{
+        margin-top: 100px;
+    }
+    &_form{
+        display: grid;
+        
+    }
+}
+
+.form_item-wrap{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

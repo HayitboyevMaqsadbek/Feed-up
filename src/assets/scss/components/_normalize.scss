@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+#root {
+    width: 100%;
+    height: 100%;
+    font-family: sans-serif;
+}
+.root_wrapper {
+    width: 100%;
+    height: 100%;
+    font-family: sans-serif;
+    &.active {
+        overflow: hidden;
+    }
+}
+
+.container {
+    max-width: 1700px;
+    width: 100%;
+    margin: auto;
+    padding: 10px;
+}
+button {
+    cursor: pointer;    
+    border: none;
+    background-color: transparent;
+}

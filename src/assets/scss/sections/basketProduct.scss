@@ -1,0 +1,86 @@
+.basket_product {
+    &-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        &_close {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            border-radius: 30px;
+            // transition: all 0.3s ease-in-out;
+        }
+        &_close:hover {
+            background-color: gainsboro;
+        }
+    }
+    &-center {
+        &_wrap {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ccc;
+        }
+        &_img {
+            width: 13%;
+            height: 10%;
+        }
+        &_left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+    }
+}
+.basket_product-center_sum-bottom-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 12px;
+    transition: all 0.2s ease-in-out;
+    color: rgba(255, 0, 0, 0.848);
+    &:hover {
+        background-color: rgba(249, 36, 36, 0.193);
+    }
+}
+.basket_product-center_sum-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &-right {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+.bottom-right_top,
+.bottom-right_center {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+.bottom-right_bottom {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    background-color: rgba(29, 148, 29, 0.764);
+    padding: 10px;
+    color: white;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    &:hover {
+        background-color: rgba(29, 148, 29, 0.585);
+    }
+}
+.linkkk {
+    text-decoration: none;
+    color: black;
+}

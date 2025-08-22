@@ -1,0 +1,24 @@
+.empty{
+    &_top{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        &-close{
+            transition: all 0.3s ease-in-out ;
+            padding: 10px;
+            border-radius: 12px;
+        }
+        &-close:hover{
+            background-color: gainsboro;
+        }
+    }
+    &_center{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        margin-top: 100px;
+        gap: 20px;
+    }
+}
